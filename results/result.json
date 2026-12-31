@@ -1,0 +1,17 @@
+{
+ "name": "vla4_groot_n15_r2",
+ "group": "P4_VLA",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "not below the reference",
+ "metric": "normalised action error, 16 steps (lower is better)",
+ "value": 7.3157,
+ "chance": 0.1464,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.007,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 15:21",
+ "notes": "GR00T N1.5 3B (NVIDIA 2025); weights nvidia/GR00T-N1.5-3B; 2048 steps of 5 episodes, 19 moving joints of 26; mean action 0.8264, holding the last command 0.1464; median correlation over the joints 0.52; peak VRAM 5.2 GiB; seed 777"
+}
